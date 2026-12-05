@@ -7,7 +7,7 @@ import { Home } from './pages/Home';
 import { NotFound } from './pages/NotFound';
 import { RootLayout } from './pages/RootLayout';
 
-createRoot(document.getElementById('root')).render(
+createRoot(document.getElementById('root')!).render(
 	<StrictMode>
 		<BrowserRouter>
 			<Routes>
