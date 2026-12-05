@@ -8,7 +8,7 @@ export const folders: Folder = [
 		id: 1,
 		categoryLabel: "minimal",
 		path: "minimal",
-		quantity: 23,
+		quantity: 43,
 		subCategories: [],
 	},
 	{
@@ -46,7 +46,7 @@ export const folders: Folder = [
 				parentID: 4,
 				categoryLabel: "nature",
 				path: "photography/nature",
-				quantity: 12,
+				quantity: 26,
 				subCategories: [],
 			},
 			{
@@ -54,7 +54,7 @@ export const folders: Folder = [
 				parentID: 4,
 				categoryLabel: "city",
 				path: "photography/city",
-				quantity: 16,
+				quantity: 19,
 				subCategories: [],
 			},
 			{
@@ -70,7 +70,7 @@ export const folders: Folder = [
 				id: 9,
 				parentID: 4,
 				path: "photography/interior",
-				quantity: 6,
+				quantity: 8,
 				subCategories: [],
 			},
 			{
@@ -116,7 +116,7 @@ export const folders: Folder = [
 								id: 89,
 								parentID: 88,
 								path: "photography/japan/urban/day",
-								quantity: 26,
+								quantity: 29,
 								subCategories: [],
 							},
 							{
@@ -125,11 +125,30 @@ export const folders: Folder = [
 								id: 90,
 								parentID: 88,
 								path: "photography/japan/urban/night",
-								quantity: 29,
+								quantity: 31,
 								subCategories: [],
 							},
 						],
 					},
+					{
+						categoryLabel: "architecture",
+						title: "architecture",
+						id: 26,
+						parentID: 17,
+						path: "photography/japan/architecture",
+						quantity: 5,
+						subCategories: [],
+					},
+					{
+						categoryLabel: "landscape",
+						title: "architecture",
+						id: 18,
+						parentID: 27,
+						path: "photography/japan/landscape",
+						quantity: 6,
+						subCategories: [],
+					},
+
 					{
 						categoryLabel: "nature",
 						title: "nature",
@@ -188,8 +207,16 @@ export const folders: Folder = [
 		id: 20,
 		categoryLabel: "cyber",
 		path: "cyber",
-		quantity: 15,
+		quantity: 23,
 		subCategories: [
+			{
+				categoryLabel: "y2k",
+				id: 28,
+				parentID: 20,
+				path: "cyber/y2k",
+				quantity: 32,
+				subCategories: [],
+			},
 			{
 				categoryLabel: "neo-culture",
 				id: 21,
@@ -222,6 +249,14 @@ export const folders: Folder = [
 		categoryLabel: "solid-color",
 		path: "solid-color",
 		quantity: 1,
+		subCategories: [],
+	},
+	{
+		title: "pixel-art",
+		id: 25,
+		categoryLabel: "pixel-art",
+		path: "pixel-art",
+		quantity: 16,
 		subCategories: [],
 	},
 	{
